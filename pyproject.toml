@@ -1,7 +1,7 @@
 [project]
 name = "glab-927-4-1"
 version = "0.1.0"
-description = "Add your description here"
+description = "Sentiment analysis of customer feedback using Python and TextBlob to evaluate polarity, subjectivity, and business insights."
 readme = "README.md"
 authors = [
     { name = "Rumana Hassin", email = "311945819+rumanahassin@users.noreply.github.com" }
